@@ -1,0 +1,108 @@
+.goals-card{
+
+  background-color: #181b26;
+
+  padding: 24px;
+
+  border-radius: 18px;
+
+  width: 100%;
+
+  min-height: 300px;
+}
+
+.goals-card h3{
+
+  color: white;
+
+  font-size: 28px;
+
+  margin-bottom: 25px;
+}
+
+.goal-input-box{
+
+  display: flex;
+
+  gap: 10px;
+
+  margin-bottom: 25px;
+}
+
+.goal-input-box input{
+
+  flex: 1;
+
+  background-color: #0f111a;
+
+  border: 1px solid #2a2d38;
+
+  color: white;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  font-size: 14px;
+}
+
+.goal-input-box button{
+
+  background-color: #7c6af7;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 18px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+
+  transition: 0.2s;
+}
+
+.goal-input-box button:hover{
+
+  background-color: #927cff;
+}
+
+.goals-card ul{
+
+  list-style: none;
+}
+
+.goals-card li{
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  color: #cfd3ec;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid #2a2d38;
+
+  font-size: 15px;
+}
+
+.goals-card li button{
+
+  background: transparent;
+
+  border: none;
+
+  color: #ff6b6b;
+
+  cursor: pointer;
+
+  font-size: 18px;
+}

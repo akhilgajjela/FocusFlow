@@ -1,0 +1,39 @@
+.stat-card{
+  background-color: #181b26;
+
+  padding: 20px;
+
+  border-radius: 16px;
+
+  width: 220px;
+  transition: 0.3s;
+}
+
+.card-title{
+  color: #7a7e99;
+
+  font-size: 14px;
+}
+
+.stat-card h1{
+  color: white;
+
+  margin-top: 10px;
+
+  font-size: 32px;
+}
+.stat-card:hover{
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 10px 25px rgba(124,106,247,0.2);
+
+}
+.card-icon{
+
+  font-size: 20px;
+
+  margin-bottom: 18px;
+
+  color: white;
+}

@@ -1,0 +1,85 @@
+.notes-card{
+
+  background-color: #181b26;
+
+  padding: 16px;
+
+  border-radius: 18px;
+
+  margin-top: 20px;
+}
+
+.notes-card h3{
+
+  color: white;
+
+  font-size: 22px;
+
+  margin-bottom: 18px;
+}
+
+.notes-card textarea{
+
+  width: 100%;
+
+  height: 80px;
+
+  background-color: #0f111a;
+
+  border: 1px solid #2a2d38;
+
+  border-radius: 12px;
+
+  padding: 14px;
+
+  color: white;
+
+  resize: none;
+
+  outline: none;
+
+  font-size: 14px;
+}
+
+.notes-card button{
+
+  margin-top: 12px;
+
+  width: 100%;
+
+  background-color: #7c6af7;
+
+  border: none;
+
+  color: white;
+
+  padding: 10px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+.notes-list{
+
+  margin-top: 16px;
+}
+
+.note-item{
+
+  background-color: #0f111a;
+
+  padding: 12px;
+
+  border-radius: 10px;
+
+  color: #cfd3ec;
+
+  margin-bottom: 10px;
+
+  line-height: 1.4;
+
+  font-size: 14px;
+}

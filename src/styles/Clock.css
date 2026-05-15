@@ -1,0 +1,16 @@
+.clock h1{
+  color: white;
+
+  font-size: 22px;
+
+  font-family: monospace;
+}
+.clock p{
+  color: #7a7e99;
+
+  font-size: 13px;
+
+  margin-top: 4px;
+
+  text-align: right;
+}

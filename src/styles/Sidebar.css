@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap');
+
+.sidebar{
+  width: 220px;
+  height: 100vh;
+  background-color: #14161f;
+}
+
+.logo{
+  margin-top: 20px;
+  margin-left: 20px;
+
+  padding-bottom: 15px;
+  border-bottom: 1px solid #2a2d38;
+}
+
+h1{
+  color: white;
+  font-size: 28px;
+  font-family: 'Instrument Sans', sans-serif;
+}
+
+span{
+  color: #7c6af7;
+}
+
+.logo p{
+  color: gray;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+.profile{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin-top: 15px;
+  margin-left: 20px;
+
+  padding-bottom: 15px;
+
+  border-bottom: 1px solid #2a2d38;
+}
+
+
+
+.avatar{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+
+  background-color: #7c6af7;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h3{
+  color: white;
+  font-family: 'Instrument Sans', sans-serif;
+}
+
+.profile p{
+  color: gray;
+  font-size: 14px;
+}
