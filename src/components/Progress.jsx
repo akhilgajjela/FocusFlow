@@ -1,4 +1,4 @@
-import '../styles/progress.css'
+import '../styles/Progress.css'
 
 function Progress() {
 
