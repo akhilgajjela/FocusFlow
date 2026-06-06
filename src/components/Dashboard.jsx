@@ -9,7 +9,7 @@ import {
 } from 'react-icons/fa'
 
 import Clock from './Clock'
-import StatCard from './StatCard'
+import StatCard from './Statcard'
 import Progress from './Progress'
 import Tasks from './Task'
 import Goals from './Goals'

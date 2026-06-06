@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-import '../styles/notes.css'
+import '../styles/Notes.css'
 
 function Notes() {
 
